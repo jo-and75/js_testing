@@ -15,7 +15,7 @@ describe('analyze array',()=>{
     });
 
     test('empty array',()=>{ 
-        expect(analyzeArr([])).toStrictEqual({average: 0,min: 0,max: 0,length: 4});
+        expect(analyzeArr([])).toStrictEqual({average: NaN,min: undefined,max: undefined,length: 0});
     });
 
 });

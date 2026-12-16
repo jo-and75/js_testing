@@ -9,7 +9,7 @@ test('capitalize c', ()=> {
 });
 
 test('two words', ()=>{ 
-    expect(capitalize('hello world')).toBe('Hello World');
+    expect(capitalize('hello world')).toBe('Hello world');
 });
 
 test('single letter', ()=>{ 

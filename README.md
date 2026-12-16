@@ -34,14 +34,13 @@ The goal was to practise the loop of writing tests, watching them fail, and then
 ├── babel.config.js
 └── package.json
 ```
-<!-- Adjust the file names above to match your repo. -->
 
 ## Getting started
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
-npm install
+git clone https://github.com/jo-and75/js_testing.git
+cd js_testing
+npm install --save-dev jest
 ```
 
 ## Running the tests
@@ -52,7 +51,6 @@ npm test -- capitalize            # run only files whose path matches "capitaliz
 npm test -- --watch               # re-run on every save
 npm test -- -t "empty string"     # run only tests whose name matches
 ```
-<!-- Check that "test": "jest" is in the scripts section of package.json. -->
 
 ## Why Babel is here
 

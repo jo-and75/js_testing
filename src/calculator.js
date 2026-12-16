@@ -1,14 +1,19 @@
 export const calculator = { 
     add : function(a,b){ 
-        return 0;
+        return a+b;
     },
     subtract : function(a,b){ 
-        return 0;
+        return a-b;
     },
     divide : function(a,b){ 
-        return 0;
+        if(b == 0){ 
+            throw new Error("Zero Division Error");
+        } else{ 
+            return a/b;
+        }
+        
     },
     multiply : function(a,b){ 
-        return 0;
+        return a*b;
     }
 };

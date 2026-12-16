@@ -3,15 +3,15 @@ import {calculator} from "../src/calculator.js";
 describe('calculator',()=>{ 
 
     test('add 2 positive integers',()=>{ 
-        expect(calculator.add(7,7)).toEqual(49);
+        expect(calculator.add(7,7)).toEqual(14);
     });
 
     test('add negative and positive integers',()=>{ 
-        expect(calculator.add(-3,9)).toEqual(-27);
+        expect(calculator.add(-3,9)).toEqual(6);
     });
 
     test('adding floats',()=>{
-        expect(calculator.add(0.1+0.3)).toBeCloseTo(0.4);
+        expect(calculator.add(0.1,0.3)).toBeCloseTo(0.4);
     });
 
     test('substracting 2 positive integers',()=>{ 
@@ -23,7 +23,7 @@ describe('calculator',()=>{
     });
 
     test('subtracting 2 negative integers',()=>{ 
-        expect(calculator.subtract(-4,-6)).toEqual(10);
+        expect(calculator.subtract(-4,-6)).toEqual(2);
     }); 
 
     test('multiplying 2 positive integers',()=>{ 
@@ -43,7 +43,7 @@ describe('calculator',()=>{
     }); 
 
     test('dividing two positive integer',()=>{ 
-        expect(calculator.divide(20,4)).toEqual(4);
+        expect(calculator.divide(20,4)).toEqual(5);
     });
 
     test('dividing by a negative integer',()=>{ 
@@ -55,7 +55,7 @@ describe('calculator',()=>{
     }); 
 
     test('dividing by zero',()=>{ 
-        expect(calculator.divide(10,0)).toThrow('Zero Division Error');
+        expect(()=> calculator.divide(10,0)).toThrow('Zero Division Error');
     });
-    
+
 });
